@@ -3,10 +3,7 @@ package couchetcp;
 import java.io.*;
 import java.net.Socket;
 
-/**
- *
- * @author salvator69
- */
+
 public class Client {
 
     private Socket ss;
@@ -15,7 +12,7 @@ public class Client {
 
     public Client(String IP, int port) throws IOException {
         ss = new Socket(IP, port);
-        out = new PrintWriter(ss.getOutputStream(), true); // autoFlush
+        out = new PrintWriter(ss.getOutputStream(), true);
         in = new ObjectInputStream(ss.getInputStream());
     }
 

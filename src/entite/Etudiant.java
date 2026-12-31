@@ -4,7 +4,6 @@ import java.io.Serializable;
 
 public class Etudiant implements Serializable {
 
-    // Meme valeur dans ServeurTCP et ClientTCP, sinon InvalidClassException
     private static final long serialVersionUID = 1L;
 
     private int idetd;
